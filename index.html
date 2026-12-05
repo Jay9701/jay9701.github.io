@@ -3,35 +3,88 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>jay9701</title>
-    <meta name="description" content="jay9701이 만드는 앱" />
+    <title>jay9701 · 앱</title>
+    <meta name="description" content="개인 개발자 jay9701이 만들고 운영하는 앱" />
+    <link rel="icon" href="/ncs-vita/icon.png" />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
-    <main>
-      <header class="hero">
-        <p class="eyebrow">1인 앱 개발자</p>
-        <h1>jay9701</h1>
-        <p class="lead">공부와 일상에 바로 쓰이는 작은 앱을 만듭니다.</p>
-      </header>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/"><span class="brand-mark">j</span>jay9701</a>
+        <nav class="site-nav">
+          <a href="#apps">앱</a>
+          <a class="nav-cta" href="mailto:qomm9701@gmail.com">문의하기</a>
+        </nav>
+      </div>
+    </header>
 
-      <h2>앱</h2>
-      <a class="app-card" href="/ncs-vita/">
-        <img src="/ncs-vita/icon.png" alt="" width="72" height="72" />
-        <div>
-          <strong>NCS비타민 (자료해석 부스터)</strong>
-          <p>NCS·PSAT·GSAT 자료해석 계산 속도 훈련 앱</p>
-          <span class="tags"><span>Android</span><span>iOS 준비 중</span></span>
+    <section class="home-hero mesh">
+      <div class="container">
+        <span class="eyebrow"><i></i>Indie app developer</span>
+        <h1>jay9701<br /><span>Apps</span></h1>
+        <p>개인 개발자 jay9701이 만들고 운영하는 앱입니다.</p>
+        <div class="stats">
+          <div><b>2021</b>첫 앱 출시</div>
+          <div><b>Android</b>Google Play</div>
+          <div><b>iOS</b>준비 중</div>
         </div>
-      </a>
+      </div>
+    </section>
 
-      <h2>문의</h2>
-      <p>
-        앱 이용 중 불편한 점이나 제안은 메일로 보내주세요.<br />
-        <a href="mailto:qomm9701@gmail.com">qomm9701@gmail.com</a>
-      </p>
+    <section class="apps" id="apps">
+      <div class="container">
+        <div class="list-head">
+          <h2>앱</h2>
+          <span>1개</span>
+        </div>
 
-      <footer>© 2026 jay9701</footer>
-    </main>
+        <a class="showcase" href="/ncs-vita/">
+          <div class="showcase-body">
+            <img class="app-icon" src="/ncs-vita/icon.png" alt="NCS비타민 앱 아이콘" />
+            <div class="badges">
+              <span class="badge">Android</span>
+              <span class="badge badge-muted">iOS 준비 중</span>
+              <span class="badge badge-accent">무료</span>
+            </div>
+            <h3>NCS비타민<small>자료해석 부스터</small></h3>
+            <p>분수 비교, 곱셈 비교, 덧셈·뺄셈, 표 빈칸 채우기를 제한 시간 안에 풀면서 NCS·PSAT·GSAT 자료해석 계산 속도를 훈련하는 앱이에요.</p>
+            <div class="more">자세히 보기 <span>→</span></div>
+          </div>
+          <div class="showcase-media">
+            <div class="phone"><img src="/ncs-vita/screens/home.jpg" alt="" /></div>
+            <div class="phone"><img src="/ncs-vita/screens/result.jpg" alt="" /></div>
+          </div>
+        </a>
+
+        <div class="next-card">다음 앱 준비 중</div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><span class="brand-mark">j</span>jay9701</a>
+            <p>개인 개발자 jay9701의 앱 소개 페이지입니다.</p>
+          </div>
+          <div>
+            <h4>앱</h4>
+            <ul>
+              <li><a href="/ncs-vita/">NCS비타민 (자료해석 부스터)</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>문의</h4>
+            <ul>
+              <li><a href="mailto:qomm9701@gmail.com">qomm9701@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 jay9701</span>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
