@@ -373,38 +373,54 @@ footer {
 
 /* ---------- 폰 목업 ---------- */
 
+/* 화면 이미지는 기기 전체 캡처(1080×2400, 상태바·제스처바 포함)를 그대로 쓴다. */
 .phone {
   position: relative;
   width: 264px;
-  aspect-ratio: 540 / 1120;
-  border-radius: 40px;
-  padding: 9px;
-  background: linear-gradient(145deg, #2b3446, #0b0f18);
+  padding: 3px;
+  border-radius: 36px;
+  background: linear-gradient(145deg, #4a5468, #1a202c 45%, #3a4356);
   box-shadow:
-    0 0 0 1.5px rgba(255, 255, 255, 0.08) inset,
+    0 0 0 1px rgba(255, 255, 255, 0.12) inset,
     var(--shadow);
   flex-shrink: 0;
 }
 
+/* 펀치홀 카메라: 상태바 중앙 */
 .phone::before {
   content: "";
   position: absolute;
-  top: 17px;
+  top: 1.9%;
   left: 50%;
-  width: 14px;
-  height: 14px;
-  margin-left: -7px;
+  width: 4.2%;
+  aspect-ratio: 1;
+  transform: translateX(-50%);
   border-radius: 50%;
-  background: #05070c;
+  background: radial-gradient(circle at 35% 35%, #1e2a44 0 25%, #05070c 45%);
+  box-shadow: 0 0 0 1.5px rgba(0, 0, 0, 0.6);
   z-index: 2;
 }
 
+/* 측면 전원 · 볼륨 버튼 */
+.phone::after {
+  content: "";
+  position: absolute;
+  right: -3px;
+  top: 21%;
+  width: 3px;
+  height: 9%;
+  border-radius: 0 2px 2px 0;
+  background: #2f3747;
+  box-shadow: 0 calc(264px * 0.28) 0 0 #2f3747;
+}
+
 .phone img {
+  display: block;
+  box-sizing: border-box;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top;
-  border-radius: 31px;
+  height: auto;
+  border: 6px solid #05070c;
+  border-radius: 33px;
   background: #fff;
 }
 
@@ -687,7 +703,7 @@ footer {
 
 .hero-phones {
   position: relative;
-  height: 600px;
+  height: 640px;
 }
 
 .hero-phones .phone {
@@ -1250,7 +1266,7 @@ footer {
   }
 
   .hero-phones {
-    height: 540px;
+    height: 580px;
   }
 
   .feature {
@@ -1300,7 +1316,7 @@ footer {
   }
 
   .hero-phones {
-    height: 470px;
+    height: 510px;
   }
 
   .hero-phones .phone {
