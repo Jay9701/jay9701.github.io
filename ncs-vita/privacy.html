@@ -38,7 +38,7 @@
     <div class="container doc">
       <div class="doc-summary">
         <div><b>가입 없음</b><span>이름·이메일 등 개인정보를 받지 않아요</span></div>
-        <div><b>기기에만 저장</b><span>설정과 구매 기록은 서버로 보내지 않아요</span></div>
+        <div><b>기기에만 저장</b><span>설정과 구매 기록은 기기에만 저장돼요</span></div>
         <div><b>광고는 AdMob</b><span>광고 표시를 위해 Google이 정보를 처리해요</span></div>
         <div><b>결제는 스토어</b><span>카드 정보는 개발자에게 전달되지 않아요</span></div>
       </div>
@@ -54,12 +54,18 @@
           앱은 회원가입·로그인 기능이 없으며, 개발자는 이름, 이메일, 전화번호 등
           이용자를 식별할 수 있는 개인정보를 수집하거나 서버로 전송하지 않습니다.
         </p>
-        <p>아래 정보는 이용자의 기기 안에만 저장되며 외부로 전송되지 않습니다.</p>
+        <p>아래 정보는 이용자의 기기 안에만 저장됩니다.</p>
         <ul>
           <li>앱 설정(다크 모드, 테마 색상, 글자 크기, 효과음·진동 설정, 연습 옵션)</li>
           <li>앱 설치 시 기기에서 생성되는 무작위 식별값</li>
-          <li>광고 제거 상품의 구매 거래 ID와 이용 만료일</li>
+          <li>Premium(광고 제거) 상품의 구매 거래 ID와 이용 만료일</li>
         </ul>
+        <p>
+          Android에서 Premium을 구매하거나 복원하면, 이용 기간을 정확히 확인하기 위해
+          Google Play가 발급한 구매 토큰을 개발자의 구매 확인 서버(Cloudflare Workers)로 보냅니다.
+          서버는 이 토큰으로 Google Play에 만료일만 조회해 앱에 돌려주며, 구매 토큰과 조회 결과를
+          저장하지 않습니다. 구매 토큰만으로는 이용자를 식별할 수 없습니다.
+        </p>
       </section>
 
       <section class="doc-card">
@@ -82,8 +88,13 @@
               </tr>
               <tr>
                 <td data-label="서비스">Google Play 결제 / Apple App Store</td>
-                <td data-label="목적">광고 제거 상품 결제</td>
+                <td data-label="목적">Premium(광고 제거) 상품 결제</td>
                 <td data-label="처리될 수 있는 정보">결제 정보(개발자는 카드 번호 등 결제 정보를 받지 않습니다)</td>
+              </tr>
+              <tr>
+                <td data-label="서비스">Cloudflare Workers</td>
+                <td data-label="목적">Android Premium 구매 확인 서버 운영</td>
+                <td data-label="처리될 수 있는 정보">구매 토큰, 요청 시 IP 주소 등 통신 정보(서버에 저장하지 않습니다)</td>
               </tr>
             </tbody>
           </table>
@@ -92,6 +103,7 @@
           <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침 ↗</a></li>
           <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 광고 정책 ↗</a></li>
           <li><a href="https://www.apple.com/kr/legal/privacy/" target="_blank" rel="noopener">Apple 개인정보처리방침 ↗</a></li>
+          <li><a href="https://www.cloudflare.com/ko-kr/privacypolicy/" target="_blank" rel="noopener">Cloudflare 개인정보처리방침 ↗</a></li>
         </ul>
       </section>
 
