@@ -7,6 +7,7 @@
     <meta name="description" content="개인 개발자 jay9701이 만들고 운영하는 앱" />
     <link rel="icon" href="/ncs-vita/icon.png" />
     <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/my-ranking/poster.css" />
   </head>
   <body>
     <header class="site-header">
@@ -36,7 +37,7 @@
       <div class="container">
         <div class="list-head">
           <h2>앱</h2>
-          <span>1개</span>
+          <span>2개</span>
         </div>
 
         <a class="showcase" href="/ncs-vita/">
@@ -57,11 +58,77 @@
           </div>
         </a>
 
-        <div class="next-card">
-          <span class="badge badge-muted">준비 중</span>
-          <h3>내 순위표<small>가제</small></h3>
-          <p>지금 만들고 있는 새 앱이에요. 이름과 내용은 바뀔 수 있어요.</p>
-        </div>
+        <a class="showcase showcase-mr" href="/my-ranking/">
+          <div class="showcase-body">
+            <img class="app-icon" src="/my-ranking/icon.png" alt="나만의 순위 앱 아이콘" />
+            <div class="badges">
+              <span class="badge">Android</span>
+              <span class="badge">iOS</span>
+              <!-- 출시되면 "출시 예정" 딱지만 뺀다 -->
+              <span class="badge badge-muted">출시 예정</span>
+              <span class="badge badge-accent">무료 · 앱 내 구매</span>
+            </div>
+            <h3>나만의 순위<small>좋아하는 것 기록장</small></h3>
+            <p>맛집, 애니, 배달 음식, 웹툰… 좋아하는 것을 담고 둘 중 하나만 골라 나만의 순위를 만드는 기록 앱이에요.</p>
+            <div class="more">자세히 보기 <span>→</span></div>
+          </div>
+          <div class="showcase-media mr-media">
+            <div class="mr-fan">
+              <div class="mr-poster t-tomato">
+                <div class="yr">2026</div>
+                <div class="tp">라멘</div>
+                <div class="sub">내가 뽑은 TOP 5</div>
+                <div class="hero"><img src="/my-ranking/img/noodle.svg" alt="" /><b>1</b></div>
+                <div class="n1">멘야 하루 쇼유라멘</div>
+                <div class="r"><b>2</b><span>골목집 돈코츠</span><img src="/my-ranking/img/noodle.svg" alt="" class="hue1" /></div>
+                <div class="r"><b>3</b><span>삿포로 식당 미소라멘</span><img src="/my-ranking/img/noodle.svg" alt="" class="hue2" /></div>
+                <div class="r"><b>4</b><span>바다면옥 시오</span><img src="/my-ranking/img/noodle.svg" alt="" class="hue3" /></div>
+                <div class="r"><b>5</b><span>홍운 탄탄면</span><img src="/my-ranking/img/noodle.svg" alt="" class="hue4" /></div>
+                <div class="mk">나만의 순위</div>
+              </div>
+              <div class="mr-poster t-ink">
+                <div class="yr">2026</div>
+                <div class="tp">애니</div>
+                <div class="sub">내가 뽑은 TOP 5</div>
+                <div class="hero"><img src="/my-ranking/img/anime.svg" alt="" /><b>1</b></div>
+                <div class="n1">별빛 정비소 2기</div>
+                <div class="r"><b>2</b><span>옥상 밴드부</span><img src="/my-ranking/img/anime.svg" alt="" class="hue1" /></div>
+                <div class="r"><b>3</b><span>우주 택배 아르바이트</span><img src="/my-ranking/img/anime.svg" alt="" class="hue2" /></div>
+                <div class="r"><b>4</b><span>여름 끝의 마녀</span><img src="/my-ranking/img/anime.svg" alt="" class="hue3" /></div>
+                <div class="r"><b>5</b><span>달빛 검객</span><img src="/my-ranking/img/anime.svg" alt="" class="hue4" /></div>
+                <div class="mk">나만의 순위</div>
+              </div>
+              <div class="mr-poster t-paper">
+                <div class="yr">전체</div>
+                <div class="tp">웹툰</div>
+                <div class="sub">내가 뽑은 TOP 5</div>
+                <div class="hero"><img src="/my-ranking/img/webtoon.svg" alt="" /><b>1</b></div>
+                <div class="n1">101호 고양이</div>
+                <div class="r"><b>2</b><span>오늘도 출근합니다</span><img src="/my-ranking/img/webtoon.svg" alt="" class="hue1" /></div>
+                <div class="r"><b>3</b><span>마법학교 낙제생</span><img src="/my-ranking/img/webtoon.svg" alt="" class="hue2" /></div>
+                <div class="r"><b>4</b><span>편의점 야간조</span><img src="/my-ranking/img/webtoon.svg" alt="" class="hue3" /></div>
+                <div class="r"><b>5</b><span>회귀한 요리사</span><img src="/my-ranking/img/webtoon.svg" alt="" class="hue4" /></div>
+                <div class="mk">나만의 순위</div>
+              </div>
+            </div>
+          </div>
+        </a>
+
+        <!-- 작은 가로 카드 (U1 카드 안3 모양). 앱이 많아지면 쓰려고 만들어 두고 지금은 숨김.
+             켜려면 아래 <a> 의 hidden 을 지운다(위 큰 카드 .showcase-mr 는 그때 지우거나 그대로 둔다).
+             모양은 style.css 의 .row-card 에 있다. -->
+        <a class="row-card" href="/my-ranking/" hidden>
+          <img class="row-card-icon" src="/my-ranking/icon.png" alt="나만의 순위 앱 아이콘" />
+          <div class="row-card-body">
+            <h3>나만의 순위<small>좋아하는 것 기록장</small></h3>
+            <p>둘 중 하나만 골라 만드는 나만의 순위</p>
+            <div class="badges">
+              <span class="badge">Android</span>
+              <span class="badge">iOS</span>
+            </div>
+          </div>
+          <span class="row-card-go" aria-hidden="true">→</span>
+        </a>
 
         <div class="next-card">
           <span class="badge badge-muted">준비 중</span>

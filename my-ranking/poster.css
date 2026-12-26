@@ -1,0 +1,150 @@
+/* 나만의 순위 TOP 5 공유 이미지 (예시)
+   소개 페이지(/my-ranking/)와 첫 화면 앱 카드(/)가 함께 쓴다.
+   색은 앱의 공유 이미지 색(design.md 2장)이고, 어두운 모드에서도 바뀌지 않는다.
+   크기는 --z(배율)로 줄인다. 원래 폭은 326px. */
+
+.mr-poster {
+  --z: 1;
+  zoom: var(--z);
+  width: 326px;
+  flex-shrink: 0;
+  padding: 20px 20px 12px;
+  border-radius: 6px;
+  background: var(--pb);
+  color: var(--pf);
+  font-family: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.6;
+  letter-spacing: -0.01em;
+  text-align: left;
+}
+
+.mr-poster.t-tomato {
+  --pb: #c93412;
+  --pf: #fff8f0;
+  --pn: #fff8f0;
+  --pkb: #fff8f0;
+  --pkf: #c93412;
+  --pl: rgba(255, 248, 240, 0.4);
+}
+
+.mr-poster.t-paper {
+  --pb: #f7f2e9;
+  --pf: #1c1814;
+  --pn: #c93412;
+  --pkb: #1c1814;
+  --pkf: #f7f2e9;
+  --pl: rgba(28, 24, 20, 0.4);
+}
+
+.mr-poster.t-ink {
+  --pb: #1c1814;
+  --pf: #f7f2e9;
+  --pn: #f7f2e9;
+  --pkb: #f7f2e9;
+  --pkf: #1c1814;
+  --pl: rgba(247, 242, 233, 0.4);
+}
+
+.mr-poster .yr {
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+.mr-poster .tp {
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.mr-poster .sub {
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.mr-poster .hero {
+  position: relative;
+  height: 160px;
+  margin-top: 12px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.mr-poster .hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mr-poster .hero b {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 6px 12px 2px 10px;
+  border-top-right-radius: 10px;
+  background: var(--pkb);
+  color: var(--pkf);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.mr-poster .n1 {
+  margin: 8px 0 6px;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mr-poster .r {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 40px;
+  border-top: 1px solid var(--pl);
+}
+
+.mr-poster .r b {
+  width: 20px;
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  color: var(--pn);
+}
+
+.mr-poster .r span {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mr-poster .r img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.mr-poster .mk {
+  margin-top: 6px;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+/* 작은 그림을 같은 그림으로 쓸 때 서로 달라 보이게 색만 돌린다 */
+.mr-poster .hue1 { filter: hue-rotate(60deg); }
+.mr-poster .hue2 { filter: hue-rotate(150deg); }
+.mr-poster .hue3 { filter: hue-rotate(220deg); }
+.mr-poster .hue4 { filter: hue-rotate(300deg); }
