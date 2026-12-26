@@ -648,37 +648,37 @@ th {
   content: none;
 }
 
-/* 세 장을 부채꼴로. 기준 크기 330×260, 넓은 화면에서는 통째로 키운다 */
+/* 세 장을 부채꼴로. 판 한가운데를 기준으로 벌린다.
+   zoom 은 left/top 까지 줄여 한쪽으로 몰리므로 여기서는 transform 만 쓴다.
+   --s 는 포스터 배율(원래 폭 326px), --gap 은 줄이기 전 간격 */
 .mr-fan {
+  --s: 0.66;
+  --gap: 182px;
   position: absolute;
   left: 50%;
   top: 50%;
-  width: 330px;
-  height: 260px;
-  margin: -130px 0 0 -165px;
-  zoom: 1.3;
+  width: 0;
+  height: 0;
+  transform: scale(var(--s));
 }
 
 .mr-fan .mr-poster {
-  --z: 0.46;
   position: absolute;
+  left: 0;
+  top: 0;
+  box-shadow: 0 14px 34px -10px rgba(28, 24, 20, 0.45);
 }
 
 .mr-fan .mr-poster:nth-child(1) {
-  left: 0;
-  top: 14px;
-  transform: rotate(-6deg);
+  transform: translate(-50%, -50%) translate(calc(var(--gap) * -1), 10px) rotate(-6deg);
 }
 
 .mr-fan .mr-poster:nth-child(2) {
-  left: 82px;
-  top: 0;
+  transform: translate(-50%, -50%) translateY(-10px);
 }
 
 .mr-fan .mr-poster:nth-child(3) {
-  left: 166px;
-  top: 16px;
-  transform: rotate(6deg);
+  transform: translate(-50%, -50%) translate(var(--gap), 10px) rotate(6deg);
 }
 
 /* 작은 가로 카드 (지금은 index.html 에서 hidden 으로 숨김) */
@@ -754,6 +754,12 @@ th {
   }
 }
 
+@media (max-width: 1120px) {
+  .mr-fan {
+    --s: 0.56;
+  }
+}
+
 @media (max-width: 960px) {
   .showcase-media.mr-media {
     min-height: 340px;
@@ -768,7 +774,8 @@ th {
   }
 
   .mr-fan {
-    zoom: 1;
+    --s: 0.44;
+    --gap: 150px;
   }
 }
 
