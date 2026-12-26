@@ -142,9 +142,3 @@
   font-weight: 700;
   opacity: 0.95;
 }
-
-/* 작은 그림을 같은 그림으로 쓸 때 서로 달라 보이게 색만 돌린다 */
-.mr-poster .hue1 { filter: hue-rotate(60deg); }
-.mr-poster .hue2 { filter: hue-rotate(150deg); }
-.mr-poster .hue3 { filter: hue-rotate(220deg); }
-.mr-poster .hue4 { filter: hue-rotate(300deg); }
