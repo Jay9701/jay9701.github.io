@@ -635,10 +635,6 @@ svg.i {
   object-fit: cover;
 }
 
-.compare img.hue {
-  filter: hue-rotate(150deg);
-}
-
 .compare .cb {
   padding: 8px 10px 10px;
 }
