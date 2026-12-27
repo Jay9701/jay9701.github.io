@@ -47,18 +47,18 @@
               <li class="more">그리고 무엇이든</li>
             </ul>
           <!--
-            스토어 버튼: 출시 전이라 누를 수 없는 "출시 예정" 자리만 둔다.
-            출시일에 아래 .soon 두 개를 공식 배지 링크로 바꾼다(이 파일 안 두 곳: 첫 화면, 토마토 띠).
+            스토어 버튼: Google Play는 2026-12-27 출시했다. App Store는 출시 전이라 "출시 예정" 자리만 둔다.
+            iPhone 출시일에 아래 .soon을 공식 배지 링크로 바꾼다(이 파일 안 두 곳: 첫 화면, 토마토 띠).
             공유에서 온 설치를 세는 값을 붙인다:
-              Google Play: https://play.google.com/store/apps/details?id=<패키지 이름>&referrer=utm_source%3Dshare%26utm_medium%3Dmy-ranking-site
+              Google Play: https://play.google.com/store/apps/details?id=com.jay9701.myranking&referrer=utm_source%3Dshare%26utm_medium%3Dmy-ranking-site
               App Store:   https://apps.apple.com/kr/app/id<앱 ID>?pt=<제공자 ID>&ct=share
-            배지 그림은 /ncs-vita/badges/ 를 쓰고 모양은 /ncs-vita/index.html 의 .store-badge 를 따른다.
+            배지 그림은 /ncs-vita/badges/ 를 쓰고 모양은 intro.css 의 .store-badge 에 있다.
           -->
             <div class="stores">
-              <span class="soon" aria-label="Google Play 출시 예정"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5v15l13-7.5z"/></svg><span><small>Google Play</small><b>출시 예정</b></span></span>
+              <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.jay9701.myranking&amp;referrer=utm_source%3Dshare%26utm_medium%3Dmy-ranking-site"><img src="/ncs-vita/badges/google-play-ko.png" alt="다운로드하기 Google Play" width="646" height="250" /></a>
               <span class="soon" aria-label="App Store 출시 예정"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4c-.8.1-1.9.7-2.4 1.5-.5.7-.9 1.7-.7 2.6.9 0 1.9-.6 2.4-1.4.5-.7.8-1.7.7-2.7z"/><path d="M12 8.6c-1-.1-2-.7-3-.7C6.9 8 5 9.8 5 13c0 3.6 2.4 7 4 7 .9 0 1.6-.6 3-.6s2 .6 3 .6c1.4 0 3.1-2.5 3.7-4.4-1.6-.7-2.6-2.1-2.6-3.8 0-1.5.8-2.7 2-3.4-.8-1.1-2-1.6-3.3-1.6-1.2 0-2 .6-2.8.6z"/></svg><span><small>App Store</small><b>출시 예정</b></span></span>
             </div>
-            <p class="store-note">Android 먼저 출시하고, iPhone은 준비하고 있어요.</p>
+            <p class="store-note">iPhone은 준비하고 있어요.</p>
           </div>
           <div class="intro-hero-visual">
             <div class="phone" role="img" aria-label="앱 화면 예시: 배달 음식 1위 바삭골목 후라이드 반반 항목 보기">
@@ -336,10 +336,10 @@
         <div class="band">
           <img src="/my-ranking/icon.png" alt="" />
           <h2 class="h2">좋아하는 것마다,<br />나만의 1위를 정해 보세요</h2>
-          <p>출시되면 무료로 받아서 바로 쓸 수 있어요.</p>
-          <!-- 스토어 버튼: 출시일에 위 첫 화면과 똑같이 공식 배지 링크로 바꾼다. -->
+          <p>무료로 받아서 바로 쓸 수 있어요.</p>
+          <!-- 스토어 버튼: 위 첫 화면과 똑같이 둔다. -->
           <div class="stores center">
-            <span class="soon" aria-label="Google Play 출시 예정"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5v15l13-7.5z"/></svg><span><small>Google Play</small><b>출시 예정</b></span></span>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.jay9701.myranking&amp;referrer=utm_source%3Dshare%26utm_medium%3Dmy-ranking-site"><img src="/ncs-vita/badges/google-play-ko.png" alt="다운로드하기 Google Play" width="646" height="250" /></a>
             <span class="soon" aria-label="App Store 출시 예정"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4c-.8.1-1.9.7-2.4 1.5-.5.7-.9 1.7-.7 2.6.9 0 1.9-.6 2.4-1.4.5-.7.8-1.7.7-2.7z"/><path d="M12 8.6c-1-.1-2-.7-3-.7C6.9 8 5 9.8 5 13c0 3.6 2.4 7 4 7 .9 0 1.6-.6 3-.6s2 .6 3 .6c1.4 0 3.1-2.5 3.7-4.4-1.6-.7-2.6-2.1-2.6-3.8 0-1.5.8-2.7 2-3.4-.8-1.1-2-1.6-3.3-1.6-1.2 0-2 .6-2.8.6z"/></svg><span><small>App Store</small><b>출시 예정</b></span></span>
           </div>
         </div>
@@ -356,8 +356,8 @@
           <div>
             <h4>앱</h4>
             <ul>
-              <!-- 출시일에 Google Play · App Store 를 스토어 링크로 바꾼다. -->
-              <li>Google Play (출시 예정)</li>
+              <!-- iPhone 출시일에 App Store 를 스토어 링크로 바꾼다. -->
+              <li><a href="https://play.google.com/store/apps/details?id=com.jay9701.myranking&amp;referrer=utm_source%3Dshare%26utm_medium%3Dmy-ranking-site">Google Play</a></li>
               <li>App Store (출시 예정)</li>
               <li><a href="/my-ranking/privacy.html">개인정보처리방침</a></li>
               <li><a href="/my-ranking/terms.html">이용약관</a></li>
