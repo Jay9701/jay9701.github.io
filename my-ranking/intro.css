@@ -314,6 +314,19 @@ svg.i {
   color: var(--ink);
 }
 
+/* Google 공식 배지. 그림 위아래 투명 여백만큼 당겨 옆 .soon과 높이를 맞춘다. */
+.store-badge {
+  display: block;
+  height: 48px;
+}
+
+.store-badge img {
+  display: block;
+  width: auto;
+  height: 64px;
+  margin: -8px 0;
+}
+
 .store-note {
   margin-top: 8px;
   font-size: 13px;
