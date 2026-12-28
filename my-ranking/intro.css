@@ -890,7 +890,7 @@ svg.i {
   text-align: center;
 }
 
-.band img {
+.band > img {
   display: block;
   width: 64px;
   height: 64px;
