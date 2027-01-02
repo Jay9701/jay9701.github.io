@@ -1,0 +1,189 @@
+---
+# 앱 이름과 시행일은 여기만 고치면 페이지 전체(제목, 본문, 아래쪽)에 반영됩니다.
+# GitHub Pages(Jekyll)가 페이지를 만들 때 아래 {{ page.app_name }} 자리를 채웁니다.
+app_name: 내일 가방(가제)
+effective_date: 2026년 12월 19일
+---
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>개인정보처리방침 · {{ page.app_name }}</title>
+    <meta name="description" content="{{ page.app_name }} 앱의 개인정보처리방침" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="/"><span class="brand-mark">j</span>jay9701</a>
+        <nav class="site-nav">
+          <a href="/">앱 목록</a>
+          <a class="nav-cta" href="mailto:qomm9701@gmail.com">문의</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="doc-hero mesh">
+      <div class="container">
+        <div class="app-id">
+          <div>
+            <strong>{{ page.app_name }}</strong>
+            <span>캠핑·여행 짐 챙기기</span>
+          </div>
+        </div>
+        <span class="eyebrow"><i></i>Privacy Policy</span>
+        <h1>개인정보처리방침</h1>
+        <p class="doc-meta">시행일 {{ page.effective_date }}</p>
+      </div>
+    </section>
+
+    <div class="container doc">
+      <div class="doc-summary">
+        <div><b>가입 없음</b><span>이름·이메일 등 개인정보를 받지 않아요</span></div>
+        <div><b>휴대폰에만 저장</b><span>여행·가방·물건 기록은 휴대폰 안에만 저장돼요</span></div>
+        <div><b>광고·통계 없음</b><span>광고도, 이용 기록을 모으는 도구도 없어요</span></div>
+        <div><b>결제는 Google Play</b><span>카드 정보는 개발자에게 전달되지 않아요</span></div>
+      </div>
+
+      <p class="doc-intro">
+        jay9701(이하 "개발자")은 {{ page.app_name }}(이하 "앱") 이용자의 개인정보를
+        중요하게 생각하며, 「개인정보 보호법」 등 관련 법령을 준수합니다.
+      </p>
+
+      <section class="doc-card">
+        <h2><span>1</span>개발자가 수집하는 개인정보</h2>
+        <p>
+          앱은 회원가입·로그인 기능이 없고, 개발자가 운영하는 서버도 없습니다.
+          개발자는 이름, 이메일, 전화번호 등 이용자를 식별할 수 있는 개인정보를 수집하거나
+          전송받지 않습니다. 앱에는 광고와 이용 통계 도구가 없습니다.
+        </p>
+        <p>아래 정보는 이용자의 휴대폰 안에만 저장되며, 개발자에게 보내지 않습니다.</p>
+        <ul>
+          <li>내 물건(이름, 아이콘)과 내 가방(이름, 종류, 넣은 물건)</li>
+          <li>여행 기록(여행 이름, 떠나는 날, 고른 가방, 물건을 담았는지·가방을 챙겼는지 여부)</li>
+          <li>알림 설정(전날 밤·당일 아침 알림 켜기와 시각)과 알림 안내를 보여 줬는지 여부</li>
+          <li>무제한 이용권이 있는지 여부와 Google Play에서 마지막으로 확인한 시각</li>
+        </ul>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>2</span>결제와 구매 복원</h2>
+        <p>
+          무제한 이용권 결제는 Google Play 결제로 이루어지며, 결제 정보는 Google이 처리합니다.
+          개발자는 카드 번호 등 결제 수단 정보를 받지 않습니다.
+        </p>
+        <p>
+          구매 기록은 Google Play가 Google 계정별로 보관합니다. 앱은 이용권 상태를 맞추고
+          구매를 복원하기 위해 앱을 열 때와 ‘구매 복원’을 누를 때 Google Play에 이 계정의 구매 기록을
+          물어봅니다. 이 확인은 휴대폰과 Google Play 사이에서만 이루어지며, 개발자의 서버를 거치지 않습니다.
+        </p>
+        <p>
+          개발자는 Google Play Console에서 Google이 제공하는 주문 기록을 볼 수 있으며,
+          이는 환불 등 구매 문의를 처리하는 데에만 사용합니다.
+        </p>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>3</span>제3자 서비스</h2>
+        <p>앱은 아래 제3자 서비스를 이용하며, 각 서비스는 자체 방침에 따라 정보를 처리합니다.</p>
+        <div class="doc-table">
+          <table>
+            <thead>
+              <tr>
+                <th>서비스</th>
+                <th>목적</th>
+                <th>처리될 수 있는 정보</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="서비스">Google Play 결제</td>
+                <td data-label="목적">무제한 이용권 결제, 구매 확인과 복원</td>
+                <td data-label="처리될 수 있는 정보">Google 계정, 결제 정보, 구매 기록(개발자는 카드 번호 등 결제 정보를 받지 않습니다)</td>
+              </tr>
+              <tr>
+                <td data-label="서비스">Android 자동 백업 (Google)</td>
+                <td data-label="목적">휴대폰 설정에서 백업이 켜져 있을 때, 다시 설치하면 기록을 되살리기 위한 백업</td>
+                <td data-label="처리될 수 있는 정보">휴대폰 안에 저장된 앱 기록(이용자 본인의 Google 계정 저장공간에 저장되며, 개발자는 볼 수 없습니다)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="doc-links">
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침 ↗</a></li>
+        </ul>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>4</span>앱이 쓰는 권한</h2>
+        <ul>
+          <li><b>알림</b> 떠나기 전날 밤과 당일 아침에 안 챙긴 것을 알려 드리기 위해 씁니다. 알림은 휴대폰 안에서 예약되며 밖으로 정보를 보내지 않습니다. Android 13 이상에서는 이용자가 허용할 때만 씁니다.</li>
+          <li><b>재부팅 뒤 실행</b> 휴대폰을 다시 켠 뒤 예약한 알림을 되살리기 위해 씁니다.</li>
+          <li><b>Google Play 결제</b> 무제한 이용권을 사고 복원하기 위해 씁니다.</li>
+        </ul>
+        <p>앱은 카메라, 위치, 연락처, 사진·파일(저장소), 광고 ID 권한을 쓰지 않습니다.</p>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>5</span>보관 및 파기</h2>
+        <p>
+          휴대폰에 저장된 정보는 이용자가 앱에서 지우거나 앱을 삭제하면 함께 삭제됩니다.
+          Android 자동 백업에 남은 정보와 Google Play의 구매 기록은 Google의 방침에 따라 보관됩니다.
+        </p>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>6</span>아동의 개인정보</h2>
+        <p>
+          앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.
+        </p>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>7</span>이용자의 권리</h2>
+        <p>
+          여행, 내 가방, 내 물건은 앱에서 언제든지 지울 수 있습니다.
+          이용자는 언제든지 앱을 삭제하여 휴대폰에 저장된 정보를 삭제할 수 있으며,
+          개인정보 관련 문의는 아래 연락처로 할 수 있습니다.
+        </p>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>8</span>개인정보 보호책임자</h2>
+        <ul>
+          <li><b>책임자</b> jay9701 (개발자)</li>
+          <li><b>이메일</b> <a href="mailto:qomm9701@gmail.com">qomm9701@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <section class="doc-card">
+        <h2><span>9</span>방침 변경</h2>
+        <p>이 방침이 변경되면 이 페이지를 통해 공지합니다.</p>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="/"><span class="brand-mark">j</span>jay9701</a>
+            <p>이 앱은 개인이 개발한 캠핑·여행 짐 챙기기 앱입니다.</p>
+            <p>앱에는 광고가 없습니다.</p>
+          </div>
+          <div>
+            <h4>지원</h4>
+            <ul>
+              <li><a href="mailto:qomm9701@gmail.com">문의하기</a></li>
+              <li><a href="/">jay9701 앱 모두 보기</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 jay9701</span>
+          <span>시행일 {{ page.effective_date }}</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
